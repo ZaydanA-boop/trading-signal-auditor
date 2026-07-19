@@ -1,0 +1,57 @@
+# Credentials — never commit
+.env
+
+# Raw WhatsApp export — contains personal messages, do not commit
+_chat.txt
+
+# Cached price data (large, re-fetchable)
+prices/
+
+# Bot runtime state
+bot/positions.json
+bot/signal_inbox.jsonl
+bot/signal_log.csv
+bot/trade_log.csv
+bot/bot.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code internal history
+.cc-history/
+
+# Internal validation artifacts
+proofs/
+
+# Generated outputs (re-creatable by running the pipeline)
+report.txt
+technicals.csv
+streamlit
+
+# Generated outputs (re-creatable by running the pipeline)
+signals_parsed.json
+trades.csv
+enriched_trades.csv
+market_context.csv

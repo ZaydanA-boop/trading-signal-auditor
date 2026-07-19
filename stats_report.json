@@ -1,0 +1,17 @@
+{
+  "n_closed": 472,
+  "n_open": 652,
+  "win_rate_closed": 0.8644,
+  "win_rate_open": 0.3896,
+  "gap_pp": 47.48,
+  "chi2": 255.002,
+  "p_chi2": 2.11e-57,
+  "odds_ratio": 9.989,
+  "p_fisher": 9.37e-62,
+  "ci_95_lo_pp": 42.57,
+  "ci_95_hi_pp": 52.27,
+  "cohens_h": 1.039,
+  "effect_size": "VERY LARGE",
+  "power": 1.0,
+  "reject_h0": true
+}

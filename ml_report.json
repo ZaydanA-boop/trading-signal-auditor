@@ -1,0 +1,69 @@
+{
+  "n_signals": 806,
+  "baseline_win": 0.4429,
+  "n_folds": 5,
+  "models": {
+    "naive_baseline": {
+      "auc": 0.5,
+      "std": 0.0
+    },
+    "additive_model": {
+      "auc": 0.5360254024514642,
+      "std": 0.02509389075868589
+    },
+    "logistic_regression": {
+      "auc": 0.49637290748537144,
+      "std": 0.05589188205009826
+    },
+    "xgboost": {
+      "auc": 0.5463436611538153,
+      "std": 0.03826237480280635
+    }
+  },
+  "improvement_vs_additive": 0.0103,
+  "switched_to_xgboost": false,
+  "top_features": [
+    [
+      "market_regime",
+      0.122
+    ],
+    [
+      "vs_sma50",
+      0.1167
+    ],
+    [
+      "vix",
+      0.0945
+    ],
+    [
+      "iwm_vs_sma20",
+      0.0892
+    ],
+    [
+      "vol_ratio",
+      0.0852
+    ],
+    [
+      "rsi14",
+      0.0813
+    ],
+    [
+      "breadth_score",
+      0.0799
+    ],
+    [
+      "rsi_zone",
+      0.0731
+    ]
+  ],
+  "coverage_22pct": {
+    "additive": {
+      "n": 147,
+      "win_rate": 0.5442
+    },
+    "xgboost": {
+      "n": 147,
+      "win_rate": 0.4422
+    }
+  }
+}

@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2026 Zaydan Ahmed
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+FINANCIAL DISCLAIMER
+
+This software is provided for educational and research purposes only. Nothing
+in this repository constitutes financial advice, investment advice, trading
+advice, or any other form of advice. The author is not a licensed financial
+advisor, broker, or investment professional.
+
+Past performance of any trading signals, scoring models, or backtests shown
+in this repository does not guarantee future results. All trading involves
+substantial risk of loss. Paper trading results do not reflect the risks of
+live trading, including but not limited to slippage, liquidity, and market
+impact.
+
+The author accepts no liability for financial losses incurred by any person
+who uses, copies, or adapts this software in any trading context whatsoever.
+Use at your own risk.

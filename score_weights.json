@@ -1,0 +1,60 @@
+{
+  "weights": {
+    "rsi_zone": {
+      "oversold": 0.0,
+      "neutral": 0.107,
+      "overbought": -0.234,
+      "unknown": 0.0
+    },
+    "vs_sma20": {
+      "above": 0.182,
+      "below": -0.855,
+      "at": -0.488,
+      "unknown": 0.0
+    },
+    "vs_sma50": {
+      "above": 0.185,
+      "below": -1.121,
+      "at": 0.916,
+      "unknown": -3.821
+    },
+    "vol_zone": {
+      "spike": 0.025,
+      "elevated": 0.274,
+      "normal": -0.033,
+      "unknown": 0.0
+    },
+    "bb_zone": {
+      "at_lower": -0.488,
+      "mid": -0.049,
+      "at_upper": 0.205,
+      "unknown": 0.0
+    },
+    "market_regime": {
+      "bull": 0.336,
+      "choppy": -0.809,
+      "bear": -0.425,
+      "unknown": 0.0
+    },
+    "vix_zone": {
+      "low": 1.536,
+      "medium": -0.195,
+      "high": 0.389,
+      "extreme": 6.179,
+      "unknown": 0.0
+    },
+    "iwm_vs_sma20": {
+      "above": 0.453,
+      "below": -0.57,
+      "at": -1.133,
+      "unknown": -0.821
+    }
+  },
+  "meta": {
+    "baseline_win_rate": 0.3821,
+    "win_threshold_pct": 5.0,
+    "ret_col": "ret_30d",
+    "n_training": 806,
+    "optimal_threshold": 1.0
+  }
+}
